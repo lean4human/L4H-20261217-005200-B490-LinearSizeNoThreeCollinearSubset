@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005200-B490-LinearSizeNoThreeCollinearSubset",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "32f354624c0df5c5e44f76957d448d95dfe9eab1ed332c3d866bea97f1c96134",
+      "source": {
+        "revision": "0bdcf2f163813666593ce5e91bfb9353f6f73ada",
+        "path": "README.md",
+        "sha256": "f6386cef175b5009bcc6852607b609e58384ea97fe7e077428a1da1737bb6027",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Problem 36, p. 102, first sentence after display (5), with the planar line-cap definition on p. 101.",
+        "prior_credit": "Paul Erdős raised the linear bound in the no-four to no-three case. Zoltán Füredi refuted it in Theorem 1.1 and Section 1.1 using the three-letter density Hales–Jewett theorem of Hillel Furstenberg and Yitzhak Katznelson."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist a real constant $c>0$ and a threshold $N\\in\\mathbb{N}$ such that for every such $S$ with $n\\ge N$, there is a subset $T\\subseteq S$ with no three collinear points and $|T|>c n$?",
+          "title": "Erdős’s question on linear-size subsets with no three collinear points",
+          "value": "Formalizing the positive claim fixes the quantifier over all finite planar point sets. Füredi’s construction can then be checked as a disproof of a single frozen proposition."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $c>0$ 和阈值 $N\\in\\mathbb{N}$，使得每个满足上述条件且 $n\\ge N$ 的 $S$ 都有子集 $T\\subseteq S$，其中任意三点不共线，且 $|T|>c n$？",
+          "title": "Erdős 关于无三点共线子集能否达到线性大小的问题",
+          "value": "将线性下界写成命题，明确它须对所有满足条件的平面有限点集成立。这样可直接用 Füredi 的构造否证固定命题。"
+        }
+      }
+    }
+  }
 }
